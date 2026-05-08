@@ -27,6 +27,10 @@ Project File Date:  05/08/2026
 <h2>Output:</h2>
 *** Using Compiler 'V6.16', folder: 'C:\Keil_v5\ARM\ARMCLANG\Bin'
 Build target 'Target 1'
+main.c(6): warning: unused variable 'x' [-Wunused-variable]
+        int x = 0;
+            ^
+1 warning generated.
 compiling main.c...
 linking...
 .\Objects\test.axf: Error: L6320W: Ignoring --entry command. Cannot find argument 'Reset_Handler'.
@@ -34,7 +38,7 @@ linking...
 Not enough information to list image symbols.
 Not enough information to list load addresses in the image map.
 Finished: 2 information, 1 warning and 1 error messages.
-".\Objects\test.axf" - 1 Error(s), 1 Warning(s).
+".\Objects\test.axf" - 1 Error(s), 2 Warning(s).
 
 <h2>Software Packages used:</h2>
 

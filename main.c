@@ -8,7 +8,7 @@ int main(void)
 	for(i=0; i<10; i++)
 	{
 		//x = i;
-		printf("x=%d\n", x);
+		//printf("x=%d\n", x);
 		//printf("i=%d\n", i);
 	}
 	
