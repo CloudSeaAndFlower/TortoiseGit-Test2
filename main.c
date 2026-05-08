@@ -9,7 +9,7 @@ int main(void)
 	{
 		//x = i;
 		//printf("x=%d\n", x);
-		printf("i=%d\n", i);
+		//printf("i=%d\n", i);
 	}
 	
 	return 0;
